@@ -1,0 +1,106 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; --ink: #061422; --aqua: #70f3e9; --accent: #ff8535; --body: #c2d3e1; --rule: #284054 }
+body { margin: 0; color: #f6faff; background: var(--ink); font: 1rem/1.8 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; overflow-wrap: anywhere }
+a { color: var(--aqua); text-underline-offset: .22em }
+a:hover, summary:hover { color: white }
+a:focus-visible, video:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px }
+img, video { display: block; max-width: 100%; height: auto }
+.wrap { width: min(88%, 1280px); margin: auto }
+.skip { position: absolute; z-index: 2; top: -10em; left: 2em; background: var(--ink); padding: 1em }
+.skip:focus { top: 0 }
+header, footer { background: #05101b; border-bottom: 1px solid var(--rule) }
+.top, .bottom, nav, .brand, .actions, .invite, .footnote { display: flex; align-items: center; gap: clamp(16px, 3vw, 40px) }
+.top, .bottom, .invite, .footnote { justify-content: space-between }
+.top { min-height: 74px }
+.brand, nav a { color: #edf6fc; text-decoration: none }
+.brand { font: italic 900 20px Arial,sans-serif; letter-spacing: .05em; gap: 13px }
+.brand img { border-radius: 10px }
+nav { font-size: .94rem }
+nav a { padding: 8px 0 }
+nav a:hover, nav a[aria-current] { color: var(--aqua) }
+footer { border-top: 1px solid var(--rule); color: #9ab4c9 }
+.bottom { padding: 32px 0; flex-wrap: wrap; font-size: .88rem }
+.hero { min-height: clamp(525px, 46vw, 865px); display: grid; position: relative; isolation: isolate; background: #07172b }
+.keyart, .hero::after { position: absolute; inset: 0; height: 100%; width: 100%; z-index: -2; object-fit: cover; object-position: 47% 22% }
+.hero::after { content: ""; z-index: -1; background: linear-gradient(90deg,#031121ed 0%,#06162991 28%,transparent 51%), linear-gradient(0deg,#061422d9,transparent 35%) }
+.intro { padding-block: 64px }
+.status, .over, .cities small { color: var(--aqua); font-weight: 750; font-size: .88rem; letter-spacing: .09em }
+.status, .over { display: flex; align-items: center; gap: 12px; margin: 0 0 18px }
+.status::before, .over::before { content: ""; background: var(--accent); width: 5px; height: 18px; transform: skew(-22deg); box-shadow: 8px 0 var(--accent); margin-right: 8px }
+h1,h2,h3 { text-wrap: balance; line-height: 1.28; margin: 0; font-weight: 850 }
+.hero h1 img { width: min(37vw, 530px); margin-left: -1vw; filter: drop-shadow(0 5px 15px #00142980) }
+.slogan { color: white; font-size: clamp(1.2rem, 2vw, 1.88rem); font-weight: 680; margin: 12px 0 32px }
+.actions { flex-wrap: wrap; gap: 26px }
+.btn,.plain { display: inline-flex; justify-content: center; align-items: center; font-weight: 780; text-decoration: none; gap: 9px }
+.btn { background: linear-gradient(120deg,#ffa144,#ff7426); color: var(--ink); padding: 13px 27px; clip-path: polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%) }
+.btn:focus-visible { clip-path: none }
+.btn:hover { color: var(--ink); background: #ffb559 }
+.plain { color: white; min-height: 44px; border-bottom: 2px solid var(--aqua) }
+.plain:hover { color: var(--aqua) }
+.film, .guide, .footnote { padding-block: clamp(50px,6.5vw,100px) }
+.film { display: grid; grid-template-columns: 2fr 3fr; align-items: center; gap: 5% }
+h2 { font-size: clamp(1.65rem,3.1vw,2.9rem) }
+h3 { font-size: 1.45rem }
+p, .paper li { color: var(--body) }
+summary { color: var(--aqua); cursor: pointer }
+figure { margin: 0 }
+video { width: 100%; aspect-ratio: 16/9; background: #000 }
+figcaption { color: #9ab2c5; font-size: .84rem; margin-top: 12px }
+.guide { background: #0e2539; border-block: 1px solid var(--rule) }
+.lead { font-size: 1.1rem; max-width: 48em }
+.cities { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; padding: 0; list-style: none; margin: 36px 0 }
+.cities li { background: #081a2b; border-bottom: 2px solid #257a87 }
+.cities img { width: 100% }
+.cities li>div { padding: 21px }
+.cities small { font-size: .82rem; letter-spacing: .015em }
+.cities h3 { margin: 6px 0 16px }
+.cities strong { color: #ffab6e }
+.cities p { margin: 5px 0; font-size: .94rem }
+.invite p, .footnote p { margin: 8px 0 0 }
+.invite .btn, .footnote a { flex-shrink: 0 }
+output { color: var(--aqua); display: block; text-align: right }
+.paper { max-width: 820px; padding-block: clamp(48px,6.5vw,96px); font-size: 1.065rem; line-height: 1.95 }
+.paper h1 { font-size: clamp(2.2rem,5vw,3.65rem) }
+.paper h2 { border-top: 1px solid var(--rule); padding-top: 32px; font-size: 1.5rem; margin-top: 36px }
+.paper h3 { margin-top: 28px; color: #ecf6ff; font-size: 1.16rem }
+.paper ol,.paper ul { padding-left: 1.45em }
+.paper li+li { margin-top: .6em }
+.paper li::marker { color: var(--aqua) }
+.contact { margin-top: 32px; background: #0e293f; border-left: 4px solid var(--accent); padding: clamp(18px, 3vw, 32px) }
+.contact h2 { margin: 0; padding: 0; border: none }
+.contact .btn { padding: 10px 20px; max-width: 100%; font-size: 1rem }
+@media(max-width:1120px) {
+  .cities { grid-template-columns: repeat(2,1fr) }
+  .intro .actions { flex-direction: column; align-items: flex-start; gap: 10px }
+  .hero h1 img { width: 40vw }
+  .film { grid-template-columns: 1fr 1.28fr }
+}
+@media(max-width:820px) {
+  .film { grid-template-columns: 1fr; gap: 25px }
+  .hero { min-height: 0; display: block }
+  .keyart { height: 84vw; object-position: 53% 0 }
+  .hero::after { background: linear-gradient(180deg, transparent 30vw, #07172b82 51vw,#07172b 82vw) }
+  .intro { padding: 47vw 0 36px }
+  .hero h1 img { width: min(82vw,420px); margin-left: -2vw }
+  .intro .actions { flex-direction: row; align-items: center; gap: 22px }
+  .slogan { margin: 8px 0 20px }
+  .wrap { width: 90% }
+  .invite, .footnote { align-items: flex-start; flex-direction: column }
+  output { text-align: left }
+  .brand { font-size: 16px; gap: 8px }
+  .top { min-height: 64px; gap: 10px }
+}
+@media(max-width:580px) {
+  .brand { font-size: 0; gap: 0 }
+  .brand img { width: 38px; height: 38px }
+  .top nav { font-size: .875rem; gap: 4vw }
+  .intro .actions { font-size: .94rem; gap: 12px }
+  .btn { padding: 12px 18px }
+  .cities { grid-template-columns: 1fr }
+  .paper,.lead { font-size: 1rem }
+  .contact .btn { padding: 10px 14px; font-size: .94rem }
+}
+@media(max-width:360px) {
+  .top nav { font-size: .8rem }
+  .contact .btn { padding: 8px; font-size: .84rem }
+}
