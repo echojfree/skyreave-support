@@ -104,3 +104,26 @@ output { color: var(--aqua); display: block; text-align: right }
   .top nav { font-size: .8rem }
   .contact .btn { padding: 8px; font-size: .84rem }
 }
+.top .language { color: var(--aqua); font-weight: 700; border-bottom: 2px solid currentColor }
+.store { margin-top: 24px; max-width: 27em; color: #f6faff; line-height: 1.55; text-shadow: 0 1px 4px #061422 }
+.store a { font-size: .94rem; display: block; width: fit-content; padding: 3px 0 }
+.store p { color: #e0ecf6; font-size: .87rem; margin: 6px 0 0 }
+#en { border-top: 1px solid var(--rule); line-height: 1.7 }
+.paper h2.english-title { margin: 0; padding: 0; border: 0; font-size: clamp(2.2rem,5vw,3.65rem) }
+.english-links { flex-wrap: wrap; gap: 4px 24px; margin-top: 14px }
+.english-links a { color: var(--aqua); text-decoration: underline }
+#en h3 { font-size: 1.4rem }
+#en h4 { font-size: 1.12rem; margin: 24px 0 0; color: #ecf6ff }
+#en .contact h3 { margin: 0 }
+@media(min-width:821px) {
+  .store { max-width: min(38vw, 31em) }
+  .intro { padding-block: 50px }
+}
+@media(max-width:580px) {
+  .top nav { gap: 2.7vw; font-size: clamp(.78rem,3.55vw,.875rem); flex-wrap: wrap }
+  .top .brand { flex-shrink: 0 }
+}
+@media(max-width:355px) {
+  .top .brand img { width: 32px; height: 32px }
+  .top nav { font-size: .74rem; gap: 2vw }
+}
