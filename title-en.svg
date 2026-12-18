@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="488" height="136" viewBox="0 0 488 136">
+<title>SKYREAVE</title>
+<defs>
+ <linearGradient id="f" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".75" stop-color="#f5fbff"/><stop offset="1" stop-color="#b8daf0"/></linearGradient>
+ <linearGradient id="o"><stop stop-color="#ff4811"/><stop offset="1" stop-color="#ff9522"/></linearGradient>
+</defs>
+<g transform="translate(46 16) skewX(-12)" fill="url(#f)">
+ <path d="M4 0H44V16H18V34H44V84H0V68H28V50H4Z"/>
+ <path transform="translate(52)" d="M0 0H17V34L33 0H46L27 40L46 84H29L17 52V84H0Z"/>
+ <path transform="translate(104)" d="M0 0H18L23 29L28 0H46L31 47V84H15V47Z"/>
+ <path transform="translate(158)" fill-rule="evenodd" d="M0 0H41L46 10V38L39 47H32L46 84H29L17 49V84H0ZM17 15V33H29V15Z"/>
+ <path transform="translate(212)" d="M0 0H42V16H17V34H37V50H17V68H42V84H0Z"/>
+ <path transform="translate(262)" fill-rule="evenodd" d="M16 0H32L48 84H31L28 66H20L17 84H0ZM24 22L21 51H27Z"/>
+ <path transform="translate(316)" d="M0 0H18L24 58L30 0H48L33 84H15Z"/>
+ <path transform="translate(372)" d="M0 0H42V16H17V34H37V50H17V68H42V84H0Z"/>
+ <path fill="url(#o)" d="M-12 96H134L118 105H-18ZM148 96H234L222 105H138ZM342 96H420L408 105H330Z"/>
+</g>
+</svg>
