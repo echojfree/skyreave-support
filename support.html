@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -17,78 +17,125 @@
 <meta property="og:image:alt" content="Skyreave pilot key art">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="stylesheet" href="sky.css">
+<script src="share.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">跳至正文</a>
+<a class="skip" data-locale="en" href="#en">Skip to content</a>
+<a class="skip" data-locale="zh" lang="zh-Hans" href="#zh">跳至正文</a>
 <header><div class="wrap top">
-  <a class="brand" href="./" aria-label="Skyreave 首页"><img width="42" height="42" src="icon.png" alt="">SKYREAVE</a>
-  <nav aria-label="网站导航">
-    <a href="./#guide">四城攻略</a>
-    <a href="support.html" aria-current="page">玩家支持</a>
-    <a href="privacy.html">隐私政策</a>
+  <a class="brand" href="./" data-locale="en" aria-label="Skyreave home"><img width="42" height="42" src="icon.png" alt="">SKYREAVE</a>
+  <a class="brand" href="./#zh" data-locale="zh" lang="zh-Hans" aria-label="Skyreave 首页"><img width="42" height="42" src="icon.png" alt="">SKYREAVE</a>
+  <nav data-locale="en" lang="en" aria-label="Main">
+    <a href="./#guide">Guide</a>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a class="language" href="#zh" lang="zh-Hans">简体中文</a>
+  </nav>
+  <nav data-locale="zh" lang="zh-Hans" aria-label="导航">
+    <a href="./#guide-zh">四城攻略</a>
+    <a href="support.html#zh" aria-current="page">玩家支持</a>
+    <a href="privacy.html#zh">隐私政策</a>
     <a class="language" href="#en" lang="en">English</a>
   </nav>
 </div></header>
 <main id="main">
+<div id="en" data-locale="en" lang="en" tabindex="-1">
+<article class="paper wrap">
+<p class="over">SKYREAVE　/　iOS</p>
+<h1>Player support</h1>
+<p class="lead">The <a href="https://apps.apple.com/app/id6847547771">App Store version</a> is 1.3.2 (Build 7). We’re preparing 1.3.3 (Build 8). Find your version in Settings → About.</p>
+<nav class="quick" aria-label="Support topics"><a href="#access-en">Purchases</a><a href="#rooms-en">Multiplayer</a><a href="#saves-en">Saved progress</a><a href="#contact-en">Contact</a></nav>
+<h2>Why does the Home Screen show a Chinese name?</h2>
+<p>In 1.3.2, the app icon may be labeled <span lang="zh-Hans">灼空战线</span>. It’s Skyreave. The upcoming 1.3.3 will show Skyreave in both languages. A new game starts in English. An update keeps your saved language preference.</p>
+<p>To switch languages, open the gear icon in the lobby and tap <strong>English / <span lang="zh-Hans">简体中文</span></strong>. This changes the game interface. It cannot change the Home Screen label in 1.3.2.</p>
+<h2 id="access-en">Where are my purchase and restore options?</h2>
+<p><strong>1.3.2, available now.</strong> A problem in this version disabled in-app purchases and purchase verification. You may be able to play content normally included in Full Access without seeing an unlock prompt. Playing it in 1.3.2 alone does not grant permanent Full Access. Keep your app installed to preserve local progress.</p>
+<p><strong>1.3.3, in preparation.</strong> The update will restore purchase checks. Team Clash on Sky Dock remains free. One optional purchase unlocks all four arenas, all four modes, six suit finishes, the Four-City Circuit and unlimited room hosting. The App Store displays your local price. No ads or subscriptions.</p>
+<ul>
+  <li>If you already bought Full Access, use the same Apple Account and connect to the internet. Once you have 1.3.3, go to Settings → Restore Purchases if the content still appears locked. You don’t need to buy it again.</li>
+  <li>Eligible players from version 1.2.0 or earlier keep Full Access. Allow the app to check your original download with Apple. If access is still missing, <a href="#contact-en">contact support</a> before resetting anything.</li>
+  <li>To unlock for the first time in 1.3.3, open Settings → Unlock Full Access or select a locked map. Review the price in Apple’s purchase sheet before confirming.</li>
+</ul>
+<h2>How do I start my first match?</h2>
+<p>Turn your device sideways. Tap Training → Sky Dock → Team Clash → Start Training to play offline without a game account. Choose 1v1, 3v3 or 5v5 and one of three bot difficulty levels. For a new objective, try the <a href="./#guide">Four-City Circuit guide</a>.</p>
+<h2>Can I adjust the controls or improve performance?</h2>
+<p>Open Settings → Button Layout. Choose a two-finger, three-finger or left-handed layout, then drag the buttons into place. If your device gets warm, lower graphics quality in Settings. For less movement on screen, enable Reduce Motion.</p>
+<h2 id="rooms-en">How do I play with friends nearby?</h2>
+<ol>
+  <li>Connect 2 to 10 devices running the same version to one trusted Wi-Fi network. Allow Local Network access and leave the server address blank in Settings → Multiplayer.</li>
+  <li>The host taps Create Room. Everyone else taps Join Room and enters the six-digit code. The host taps Start Match once both teams have a player.</li>
+  <li>Keep the game in the foreground. If the room doesn’t appear, check network permissions and Wi-Fi client isolation. Nearby rooms send unencrypted data. Avoid public networks and keep codes private.</li>
+</ol>
+<p>Joining by code is always free. In 1.3.3 you can host twice for free on this device. A nearby room counts once it’s ready, even if nobody joins. Hosting a Quick Match counts toward the same limit. After two free rooms, both hosting and Quick Match require Full Access.</p>
+<h2>Why is Quick Match still waiting?</h2>
+<p>With the default settings and Game Center enabled, Quick Match looks for one other player. Both players need to sign in to Game Center and choose the same map and mode. A custom server only matches players on that server. You can cancel and play offline if no one is available.</p>
+<h2 id="saves-en">How do I manage my progress?</h2>
+<p>Progress stays on this device. Restoring a purchase brings back Full Access. Match history remains on the original device. To start over, choose Settings → About → Privacy &amp; Saves → Reset save in the lobby, then confirm. This permanently replaces the current profile. The developer cannot recover it remotely. <a href="privacy.html#control-en">See what a reset removes.</a></p>
+<section class="contact" id="contact-en">
+  <h2>Contact echo, the developer</h2>
+  <p>Email us with feedback, privacy requests or concerns about your rights. For a technical issue, include your device model, iOS version, game version, map and the steps leading up to the issue. Hide call signs, room codes, QR codes, network addresses and notifications in screenshots. Please keep passwords, saved games and payment details private.</p>
+  <a class="btn" href="mailto:echojayecho@gmail.com?subject=SKYREAVE%20iOS">echojayecho@gmail.com ↗</a>
+</section>
+<h2>How can I report a rights concern?</h2>
+<p><a href="#contact-en">Email support</a> with a page link or the location in the game, the source of the work, your connection to the rights in question and a way to reach you. Please omit identity documents, account credentials and unrelated personal details.</p>
+</article>
+</div>
+<div id="zh" data-locale="zh" lang="zh-Hans" tabindex="-1">
 <article class="paper wrap">
 <p class="over">SKYREAVE　/　iOS</p>
 <h1>玩家支持</h1>
-<p class="lead">这里汇总 Skyreave iOS 1.3.2（Build 7）的开局、联机、购买和存档说明。游戏默认使用 English，也支持简体中文；下载时间取决于 App Review 与地区发布。</p>
+<p class="lead"><a href="https://apps.apple.com/app/id6847547771">App Store 当前在售版本</a>为 1.3.2（构建 7）。我们正在准备 1.3.3（构建 8）。可在游戏「设置 → 关于」中查看版本号。</p>
+<nav class="quick" aria-label="支持主题"><a href="#access-zh">购买与恢复</a><a href="#rooms-zh">好友联机</a><a href="#saves-zh">本机存档</a><a href="#contact">联系开发者</a></nav>
+<h2>为什么主屏幕显示中文名字？</h2>
+<p>1.3.2 的游戏图标下可能显示「灼空战线」，这就是 Skyreave。准备中的 1.3.3 将在两种语言下统一显示 Skyreave。首次安装默认进入英文界面，更新会沿用存档中的语言偏好。</p>
+<p>在大厅点齿轮，再点 <strong>English / 简体中文</strong> 即可切换游戏界面语言。1.3.2 的主屏幕名称不会随此设置改变。</p>
+<h2 id="access-zh">找不到购买或恢复购买入口怎么办？</h2>
+<p><strong>当前在售的 1.3.2</strong> 缺少应用内购买和权益核验功能。你可能无需解锁就能游玩完整版内容。仅在这一版玩过这些内容不会自动获得永久完整版权益。请保留已安装的游戏，以免丢失本机进度。</p>
+<p><strong>准备中的 1.3.3</strong> 将恢复购买和权益核验功能。云顶空港的团队竞技仍可免费体验。一次性购买完整版可不限次数开房，畅玩全部四张地图、四种模式和四城挑战，使用全部六套外观。价格以 App Store 显示为准，无广告、无订阅。</p>
+<ul>
+  <li>已购买完整版的玩家请使用购买时的 Apple 账户并联网。更新到 1.3.3 后若内容仍被锁定，请点「设置 → 恢复购买」，无需重复购买。</li>
+  <li>符合条件的 1.2.0 及更早版本玩家保留完整版权益。请联网让游戏向 Apple 核验首次下载记录。若仍无法使用，请在重置存档前<a href="#contact">联系开发者</a>。</li>
+  <li>在 1.3.3 中首次购买时，可点「设置 → 解锁完整版」或选择带锁地图，在 Apple 购买窗口核对价格后再确认。</li>
+</ul>
+<h2>怎样开始第一局？</h2>
+<p>横屏进入大厅，打开「训练场」，选择「云顶空港」和「团队竞技」，再点「开始训练」即可离线练习，无需创建游戏账号。可选一对一、三对三或五对五，人机有三档难度。想挑战更多目标，可以看看<a href="./#guide-zh">四城攻略</a>。</p>
+<h2>触控不顺手或画面卡顿怎么办？</h2>
+<p>在「设置 → 按键布局」里可以选双指、三指或左手布局，再拖动操作键。设备发热时可在设置里调低画质，容易晕动时可以开启「减少动态效果」。</p>
+<h2 id="rooms-zh">怎么和附近的朋友开房？</h2>
+<ol>
+  <li>附近房间支持 2 至 10 人。请使用相同版本，接入同一个可信的无线网络，允许访问本地网络。打开「设置 → 联机设置」，确保对战服务器地址留空。</li>
+  <li>房主点「创建房间」，其他人点「加入房间」，输入六位房间码。两队各有至少一人后，由房主点「开始比赛」。</li>
+  <li>保持游戏在前台。若搜不到房间，检查本地网络权限和无线网络的设备隔离设置。附近房间以明文传输，请勿使用公共网络或公开分享房间码。</li>
+</ol>
+<p>输码加入好友房始终免费。在 1.3.3 中，每台设备有两次免费开房机会。附近房间创建成功后即计一次，即使没有其他玩家加入。快速匹配时担任房主也会计入同一额度。两次机会用完后，开房和快速匹配均需完整版。</p>
+<h2>为什么快速匹配一直在等？</h2>
+<p>启用 Game Center 并使用默认联机设置时，快速匹配会寻找一名对手。双方需要登录 Game Center 并选择相同的地图和模式。使用自选服务器时，只能遇到同一服务器中的玩家。匹配人数不足时，可以取消匹配，先去训练场练习。</p>
+<h2 id="saves-zh">如何管理或重置进度？</h2>
+<p>进度保存在这台设备上。恢复购买只能恢复完整版权益，无法找回战绩。若要重新开始，在大厅进入「设置 → 关于 → 隐私与存档 → 重置存档」，再次确认后会永久覆盖当前档案，开发者无法远程找回。<a href="privacy.html#control">了解存档与删除范围</a>。</p>
 <section class="contact" id="contact">
   <h2>联系开发者 echo</h2>
   <p>游戏反馈、隐私请求或权益问题均可来信。请写明设备型号、系统版本、游戏版本、所在地图和出现问题前的操作。截图请遮住代号、房间码、二维码、网络地址和通知。无需提供密码、存档或付款资料。</p>
   <a class="btn" href="mailto:echojayecho@gmail.com?subject=SKYREAVE%20iOS">echojayecho@gmail.com ↗</a>
 </section>
-<h2>怎样开始第一局？</h2>
-<p>横屏进入大厅。免费玩家打开「训练场」，选择「云顶空港」和「团队竞技」，再选「开始训练」即可离线练习，无需创建游戏账号。完整版玩家可打开「四城挑战」，选择「逐星过海」并开始挑战。<a href="./#guide">查看挑战路线</a>。</p>
-<h2>触控不顺手或画面卡顿怎么办？</h2>
-<p>在「设置 → 按键布局」里可以选双指、三指或左手布局，再拖动操作键。设备发热时可在设置里调低画质，容易晕动时可以开启「减少动态效果」。</p>
-<h2>怎么和附近的朋友开房？</h2>
-<p>加入好友房始终免费。免费玩家可以创建两次房间；一次性购买完整版后可不限次数开房，并解锁四城挑战、全部地图和模式以及外观。</p>
-<ol>
-  <li>两台设备使用相同版本，接入同一个可信 Wi-Fi，允许本地网络访问。打开「设置 → 联机设置」，确保对战服务器地址留空。</li>
-  <li>房主点「创建房间」，另一人点「加入房间」，输入六位房间码。双方各有一人后由房主开始。</li>
-  <li>保持游戏在前台。若搜不到房间，检查本地网络权限和 Wi-Fi 的设备隔离设置。附近房间以明文传输，请勿使用公共网络或公开分享邀请码。</li>
-</ol>
-<h2>为什么快速匹配一直在等？</h2>
-<p>在启用 Game Center 的版本里，默认快速匹配需要双方登录 Game Center 并选择相同地图和模式。使用自选服务器时，只能遇到同一服务器中的玩家。匹配人数不足时，可以先去训练场练习。</p>
-<h2>如何管理或重置进度？</h2>
-<p>进度保存在这台设备上，开发者无法远程恢复。返回大厅，进入「设置 → 关于 → 隐私与存档 → 重置存档」，再次确认后才会重置。此操作无法撤销。<a href="privacy.html#control">了解存档与删除范围</a>。</p>
 <h2>发现可能侵害权益的内容？</h2>
 <p>请把涉及的页面链接或游戏画面位置、作品来源、权利关系说明和可回复的联系方式发至<a href="#contact">支持邮箱</a>，方便核查。请勿附上身份证件、账号凭据或无关个人信息。</p>
 </article>
-<article class="paper wrap" id="en" lang="en">
-<p class="over">SKYREAVE　/　iOS</p>
-<h2 class="english-title">Player support</h2>
-<nav class="english-links" aria-label="English pages"><a href="./#en">Game guide</a><a href="privacy.html#en">Privacy policy</a><a href="#main" lang="zh-Hans">简体中文 ↑</a></nav>
-<p class="lead">This page covers Skyreave for iOS 1.3.2 (Build 7). The game opens in English and also supports Simplified Chinese. Availability depends on App Review and release in your region.</p>
-<section class="contact" id="contact-en">
-  <h3>Contact echo, the developer</h3>
-  <p>Email us with feedback, privacy requests or concerns about your rights. For a technical issue, include your device model, iOS version, game version, map and the steps leading up to the issue. Hide call signs, room codes, QR codes, network addresses and notifications in screenshots. Please keep passwords, saved games and payment details private.</p>
-  <a class="btn" href="mailto:echojayecho@gmail.com?subject=SKYREAVE%20iOS">echojayecho@gmail.com ↗</a>
-</section>
-<h3>How do I start my first match?</h3>
-<p>Turn your device sideways. For free solo play, open <span lang="zh-Hans">训练场</span> (Training), choose <span lang="zh-Hans">云顶空港</span> (Sky Dock) and <span lang="zh-Hans">团队竞技</span> (Team Clash), then tap <span lang="zh-Hans">开始训练</span> (Start Training). Full-version players can open <span lang="zh-Hans">四城挑战</span> (Four-City Circuit), select <span lang="zh-Hans">逐星过海</span> and start the challenge. See the <a href="./#en">challenge guide</a>.</p>
-<h3>Can I adjust the controls or improve performance?</h3>
-<p>Open <span lang="zh-Hans">设置 → 按键布局</span> (Settings → Button Layout). Choose a two-finger, three-finger or left-handed layout, then drag the buttons into place. If your device gets warm, lower the graphics quality in Settings. For less movement on screen, enable <span lang="zh-Hans">减少动态效果</span> (Reduce Motion).</p>
-<h3>How do I play with a friend nearby?</h3>
-<p>Joining a friend's room is always free. The free version allows two hosted rooms. The one-time full-version unlock removes the hosting limit and unlocks the Four-City Circuit, all maps and modes, and cosmetics.</p>
-<ol>
-  <li>Use the same game version on both devices, join the same trusted Wi-Fi network and allow local network access. In <span lang="zh-Hans">设置 → 联机设置</span> (Settings → Multiplayer), leave the server address blank.</li>
-  <li>The host taps <span lang="zh-Hans">创建房间</span> (Create Room). The other player taps <span lang="zh-Hans">加入房间</span> (Join Room) and enters the six-digit room code. The host can start once both teams have a player.</li>
-  <li>Keep the game in the foreground. If the room doesn't appear, check local network permissions and Wi-Fi client isolation. Nearby rooms send unencrypted data. Avoid public networks and keep invitation codes private.</li>
-</ol>
-<h3>Why is Quick Match still waiting?</h3>
-<p>In builds with Game Center enabled, default Quick Match requires both players to sign in to Game Center and choose the same map and mode. If you select a custom server, you can only match with players on that server. Try the training arena if there aren't enough players.</p>
-<h3>How do I manage or reset my progress?</h3>
-<p>Progress stays on this device. The developer cannot restore it remotely. In the lobby, select <span lang="zh-Hans">设置 → 关于 → 隐私与存档 → 重置存档</span> (Settings → About → Privacy &amp; Saves → Reset Save). The game asks you to confirm. A reset is permanent. <a href="privacy.html#control-en">Learn what a reset removes</a>.</p>
-<h3>How can I report a rights concern?</h3>
-<p><a href="#contact-en">Email support</a> with a link to the page or the location in the game, the source of the work, your connection to the rights in question and a way to reach you. Please omit identity documents, account credentials and unrelated personal details.</p>
-</article>
+</div>
 </main>
 <footer><div class="wrap bottom">
   <span>© 2026 echo　·　Skyreave</span>
-  <nav aria-label="页脚"><a href="./">游戏首页</a><a href="support.html">玩家支持</a><a href="privacy.html">隐私政策</a></nav>
+  <nav data-locale="en" lang="en" aria-label="Footer">
+    <a href="./">Home</a>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a class="language" href="#zh" lang="zh-Hans">简体中文</a>
+  </nav>
+  <nav data-locale="zh" lang="zh-Hans" aria-label="页脚">
+    <a href="./#zh">首页</a>
+    <a href="support.html#zh" aria-current="page">玩家支持</a>
+    <a href="privacy.html#zh">隐私政策</a>
+    <a class="language" href="#en" lang="en">English</a>
+  </nav>
 </div></footer>
 </body>
 </html>

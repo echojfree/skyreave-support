@@ -1,6 +1,13 @@
 * { box-sizing: border-box }
 :root { color-scheme: dark; --ink: #061422; --aqua: #70f3e9; --accent: #ff8535; --body: #c2d3e1; --rule: #284054 }
 body { margin: 0; color: #f6faff; background: var(--ink); font: 1rem/1.8 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; overflow-wrap: anywhere }
+html[data-locale="en"] [data-locale="zh"], html[data-locale="zh"] [data-locale="en"] { display: none }
+/* Preserve language links with scripts disabled. Older browsers get both texts. */
+@supports selector(body:has(:target)) {
+  html:not([data-locale]) body:has(#zh:target,#zh :target) [data-locale="en"],
+  html:not([data-locale]) body:not(:has(#zh:target,#zh :target)) [data-locale="zh"] { display: none }
+}
+#en, #zh { scroll-margin-top: 6rem }
 a { color: var(--aqua); text-underline-offset: .22em }
 a:hover, summary:hover { color: white }
 a:focus-visible, video:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px }
@@ -15,7 +22,7 @@ header, footer { background: #05101b; border-bottom: 1px solid var(--rule) }
 .brand, nav a { color: #edf6fc; text-decoration: none }
 .brand { font: italic 900 20px Arial,sans-serif; letter-spacing: .05em; gap: 13px }
 .brand img { border-radius: 10px }
-nav { font-size: .94rem }
+nav { font-size: .94rem; flex-wrap: wrap; row-gap: .25rem }
 nav a { padding: 8px 0 }
 nav a:hover, nav a[aria-current] { color: var(--aqua) }
 footer { border-top: 1px solid var(--rule); color: #9ab4c9 }
@@ -44,6 +51,13 @@ h3 { font-size: 1.45rem }
 p, .paper li { color: var(--body) }
 summary { color: var(--aqua); cursor: pointer }
 figure { margin: 0 }
+figure img { width: 100%; height: auto }
+.slogan { max-width: 25ch; text-wrap: balance; text-shadow: 0 2px 7px #061422 }
+.store strong, .paper strong, .lead strong, .film strong { color: #f6faff }
+.paper .quick { display: flex; flex-wrap: wrap; gap: .45em 1.4em; font-weight: 650 }
+.paper .quick a { color: var(--aqua); text-decoration: underline }
+.paper :target { scroll-margin-top: 16px }
+.top .brand { flex-shrink: 0 }
 video { width: 100%; aspect-ratio: 16/9; background: #000 }
 figcaption { color: #9ab2c5; font-size: .84rem; margin-top: 12px }
 .guide { background: #0e2539; border-block: 1px solid var(--rule) }
@@ -79,8 +93,8 @@ output { color: var(--aqua); display: block; text-align: right }
   .film { grid-template-columns: 1fr; gap: 25px }
   .hero { min-height: 0; display: block }
   .keyart { height: 84vw; object-position: 53% 0 }
-  .hero::after { background: linear-gradient(180deg, transparent 30vw, #07172b82 51vw,#07172b 82vw) }
-  .intro { padding: 47vw 0 36px }
+  .hero::after { background: linear-gradient(180deg, transparent 32vw, #07172bc7 55vw,#07172b 82vw) }
+  .intro { padding: 54vw 0 36px }
   .hero h1 img { width: min(82vw,420px); margin-left: -2vw }
   .intro .actions { flex-direction: row; align-items: center; gap: 22px }
   .slogan { margin: 8px 0 20px }
@@ -108,22 +122,19 @@ output { color: var(--aqua); display: block; text-align: right }
 .store { margin-top: 24px; max-width: 27em; color: #f6faff; line-height: 1.55; text-shadow: 0 1px 4px #061422 }
 .store a { font-size: .94rem; display: block; width: fit-content; padding: 3px 0 }
 .store p { color: #e0ecf6; font-size: .87rem; margin: 6px 0 0 }
-#en { border-top: 1px solid var(--rule); line-height: 1.7 }
-.paper h2.english-title { margin: 0; padding: 0; border: 0; font-size: clamp(2.2rem,5vw,3.65rem) }
-.english-links { flex-wrap: wrap; gap: 4px 24px; margin-top: 14px }
-.english-links a { color: var(--aqua); text-decoration: underline }
-#en h3 { font-size: 1.4rem }
-#en h4 { font-size: 1.12rem; margin: 24px 0 0; color: #ecf6ff }
-#en .contact h3 { margin: 0 }
 @media(min-width:821px) {
-  .store { max-width: min(38vw, 31em) }
+  .store { max-width: min(40vw, 31em) }
+  .hero::after { background: linear-gradient(90deg,#031121ed 0%,#061629ad 34%,transparent 66%),linear-gradient(0deg,#061422d9,transparent 35%) }
   .intro { padding-block: 50px }
 }
 @media(max-width:580px) {
-  .top nav { gap: 2.7vw; font-size: clamp(.78rem,3.55vw,.875rem); flex-wrap: wrap }
+  .top nav { gap: .25em 2.7vw; font-size: clamp(.78rem,3.55vw,.875rem); flex-wrap: wrap }
+  .paper .quick { font-size: 1rem }
+  .bottom { gap: 12px }
+  .bottom nav { gap: .25em 3vw }
   .top .brand { flex-shrink: 0 }
 }
 @media(max-width:355px) {
   .top .brand img { width: 32px; height: 32px }
-  .top nav { font-size: .74rem; gap: 2vw }
+  .top nav { font-size: .74rem; gap: .25em 2vw }
 }

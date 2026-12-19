@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#061422">
 <meta name="referrer" content="no-referrer">
 <meta name="author" content="echo">
-<title>Skyreave - 3D Sci-Fi FPS · Official site</title>
-<meta name="description" content="Skyreave is a first-person sci-fi arena for iOS. Train offline, play Team Clash and connect with friends over the same Wi-Fi network.">
+<title>Skyreave · Offline FPS &amp; Wi-Fi battles for iPhone and iPad</title>
+<meta name="description" content="Skyreave is a first-person sci-fi shooter for iPhone and iPad. Train offline, play Team Clash and connect with friends over the same Wi-Fi network.">
 <link rel="canonical" href="https://echojfree.github.io/skyreave-support/">
-<meta property="og:title" content="Skyreave - 3D Sci-Fi FPS">
+<meta property="og:title" content="Skyreave · Sci-fi arena shooter for iOS">
 <meta property="og:type" content="website">
 <meta property="og:description" content="Train offline, play Team Clash and connect with friends over the same Wi-Fi network in Skyreave.">
 <meta property="og:url" content="https://echojfree.github.io/skyreave-support/">
@@ -17,52 +17,117 @@
 <meta property="og:image:alt" content="Skyreave pilot key art">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="stylesheet" href="sky.css">
+<script src="share.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">跳至正文</a>
+<a class="skip" data-locale="en" href="#en">Skip to content</a>
+<a class="skip" data-locale="zh" lang="zh-Hans" href="#zh">跳至正文</a>
 <header><div class="wrap top">
-  <a class="brand" href="./" aria-label="Skyreave 首页"><img width="42" height="42" src="icon.png" alt="">SKYREAVE</a>
-  <nav aria-label="网站导航">
-    <a href="./#guide">四城攻略</a>
-    <a href="support.html">玩家支持</a>
-    <a href="privacy.html">隐私政策</a>
+  <a class="brand" href="./" data-locale="en" aria-label="Skyreave home"><img width="42" height="42" src="icon.png" alt="">SKYREAVE</a>
+  <a class="brand" href="./#zh" data-locale="zh" lang="zh-Hans" aria-label="Skyreave 首页"><img width="42" height="42" src="icon.png" alt="">SKYREAVE</a>
+  <nav data-locale="en" lang="en" aria-label="Main">
+    <a href="./#guide">Guide</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a class="language" href="#zh" lang="zh-Hans">简体中文</a>
+  </nav>
+  <nav data-locale="zh" lang="zh-Hans" aria-label="导航">
+    <a href="./#guide-zh">四城攻略</a>
+    <a href="support.html#zh">玩家支持</a>
+    <a href="privacy.html#zh">隐私政策</a>
     <a class="language" href="#en" lang="en">English</a>
   </nav>
 </div></header>
 <main id="main">
+<div id="en" data-locale="en" lang="en" tabindex="-1">
 <section class="hero" aria-label="Skyreave">
-  <img class="keyart" src="pilot.webp" width="1774" height="887" alt="银发飞行员身披橙色围巾，身后是云海与环形空港。主视觉使用 AI 生成。" fetchpriority="high">
+  <img class="keyart" src="pilot.webp" width="1774" height="887" alt="A silver-haired pilot in an orange scarf above Sky Dock." fetchpriority="high">
   <div class="wrap intro">
-    <p class="status">iOS 1.3.2（Build 7）　·　上架时间取决于审核与地区发布</p>
+    <p class="status">iPhone &amp; iPad · iOS 16+</p>
     <h1><img src="title-en.svg" alt="Skyreave" width="488" height="136"></h1>
-    <p class="slogan">四座城，四种模式，抢下下一颗星核。</p>
-    <div class="actions"><a class="btn" href="#film"><span aria-hidden="true">▶</span> 看 15 秒实录</a><a class="plain" href="#guide">查看八星路线 ↓</a></div>
+    <p class="slogan">Double jump onto the bridge. Take the next shot from above.</p>
+    <div class="actions"><a class="btn" href="https://apps.apple.com/app/id6847547771">View on the App Store ↗</a><a class="plain" href="#guide">Four-City Circuit guide ↓</a></div>
     <div class="store">
-      <a href="https://apps.apple.com/app/id6847547771">查看 App Store 上架状态 ↗</a>
-      <a lang="en" href="https://apps.apple.com/app/id6847547771">Check App Store availability ↗</a>
-      <p>游戏默认使用 English，也支持简体中文。免费内容包含离线训练；一次性购买可解锁完整内容。审核通过并在当地开放后方可下载。</p>
+      <p>Play Team Clash on Sky Dock for free. Train offline against bots or share a room code with friends on the same Wi-Fi network.</p>
+      <p><strong>Available now · 1.3.2</strong> may show <span lang="zh-Hans">灼空战线</span> on the Home Screen. Buying and restoring Full Access are unavailable in this version.</p>
+      <a href="support.html#access-en">What changes in the upcoming 1.3.3 update?</a>
     </div>
   </div>
 </section>
 <section class="wrap film" id="film" aria-labelledby="film-title">
   <div>
-    <p class="over">01　/　夺星接力</p>
-    <h2 id="film-title">第一颗星核，<br>现在交，还是再攒？</h2>
-    <p>跑进青色光圈，一颗星核换一分，攒齐四颗能换六分。可要是中途出局，手里的星核就会掉在原地。交付点每 30 秒换一次，你打算走哪条路？</p>
-    <details><summary>查看实录文字版</summary><p>霓虹水岸，飞行员拾起星核冲上高架。云顶空港，双方在青色光圈相遇。镜头切到浮岚海庭的人机挑战，再到赤砂基地的核心突围。片尾展示四城挑战的八星解锁目标。</p></details>
+    <p class="over">01　/　Star Relay</p>
+    <h2 id="film-title">Bank one core or risk carrying four?</h2>
+    <p>Run into the cyan ring with a single core for one point. Bring four at once for six. If you get knocked out, you drop every core you carried. The ring moves every 30 seconds, so watch the clock before you cross the bridge.</p>
+    <p><strong>We’re preparing 1.3.3.</strong> This update will restore the one-time Full Access purchase. It includes Star Relay, the Four-City Circuit, all four maps and modes, six suit finishes and unlimited hosting.</p>
+    <p>In 1.3.3, you can host twice for free. Joining by code stays free. Eligible players from 1.2.0 or earlier keep Full Access. <a href="support.html#access-en">Purchase and restore help</a></p>
   </div>
   <figure>
-    <video width="1920" height="1080" preload="none" playsinline controls poster="noa-view.webp" aria-label="Skyreave four-city gameplay, 15-second desktop test recording">
-      <source src="StarRelay.mp4" type="video/mp4">
-      <a href="StarRelay.mp4">打开短片</a>
-    </video>
-    <figcaption>本视频来自本地测试客户端，展示真实玩法流程；iOS 版的画面和操作可能有所不同。主视觉、头像及场景远景使用 AI 生成，音效由游戏实时合成。</figcaption>
+    <img src="noa-view.webp" width="1024" height="576" loading="lazy" alt="A raised walkway over the water at Neon Quay.">
+    <figcaption>Neon Quay arena artwork. The key art, avatar and distant scenery use AI-generated images. The game synthesizes music and sound effects as you play.</figcaption>
   </figure>
 </section>
 <section class="guide" id="guide" aria-labelledby="guide-title"><div class="wrap">
-  <p class="over">02　/　首发八星挑战</p>
-  <h2 id="guide-title">四座城，十二颗星章。</h2>
-  <p class="lead">从大厅的「四城挑战」出发。每站完赛、达成专项、赢得比赛各给一颗星章。先跑完四站，再补齐四个专项，即使没有全胜，也能集够八星解锁「极光行者」外观。重复挑战会保留已拿到的星章。</p>
+  <p class="over">02　/　Four-City Circuit</p>
+  <h2 id="guide-title">Four cities. Twelve medals.</h2>
+  <p class="lead">At each stop, earn one medal for finishing, one for completing the objective and one for winning. Finish all four matches and meet all four objectives for eight medals, even without a win. Keep the medals you earn when you retry.</p>
+  <ol class="cities">
+    <li><img src="jade-view.webp" width="1024" height="576" loading="lazy" alt="Red walkways on Jade Tide">
+      <div><small>01　/　Jade Tide · Star Relay</small><h3>Star Crossing</h3><strong>Score at least 3 delivery points.</strong>
+      <p>Follow the cyan marker. Deliver three cores together for four points or play it safe and bank them one by one.</p></div></li>
+    <li><img src="ion-view.webp" width="1024" height="576" loading="lazy" alt="The blue and white bridge at Sky Dock">
+      <div><small>02　/　Sky Dock · Team Clash</small><h3>Wind Runner</h3><strong>Use two speed boosts.</strong>
+      <p>Look for gold arrows on either flank. Jump again above the bridge to spot the next boost before you land.</p></div></li>
+    <li><img src="noa-view.webp" width="1024" height="576" loading="lazy" alt="Neon Quay after dark">
+      <div><small>03　/　Neon Quay · Flux Point</small><h3>Night Takeover</h3><strong>Hold the zone for 5 seconds.</strong>
+      <p>Step into the gold ring. Scoring pauses if both teams are inside. Watch for the next zone on your radar.</p></div></li>
+    <li><img src="sol-view.webp" width="1024" height="576" loading="lazy" alt="The red outpost at Solar Yard">
+      <div><small>04　/　Solar Yard · Core Rush</small><h3>Dune Decider</h3><strong>Get 2 eliminations or assists in total.</strong>
+      <p>You get one life per round. Stay close to teammates. Assists still count after you switch sides.</p></div></li>
+  </ol>
+  <div class="invite">
+    <div><h3>Race a friend to eight medals</h3><p>Share the route and compare your results. Each player keeps their own progress on their device.</p></div>
+    <a class="btn" href="https://echojfree.github.io/skyreave-support/#guide" data-share aria-controls="result">Share guide ↗</a>
+  </div>
+  <output id="result" aria-live="polite"></output>
+</div></section>
+<section class="wrap footnote">
+  <div><h2>Ready for your first match?</h2><p>Find the language switch, set up a nearby room or check your saved progress.</p></div>
+  <a class="plain" href="support.html">Player support →</a>
+</section>
+</div>
+<div id="zh" data-locale="zh" lang="zh-Hans" tabindex="-1">
+<section class="hero" aria-label="Skyreave">
+  <img class="keyart" src="pilot.webp" width="1774" height="887" alt="银发飞行员身披橙色围巾，身后是云海与环形空港。" fetchpriority="high">
+  <div class="wrap intro">
+    <p class="status">iPhone 与 iPad · iOS 16 及以上</p>
+    <h1><img src="title-en.svg" alt="Skyreave" width="488" height="136"></h1>
+    <p class="slogan">二段跳跃上空桥，从高处抢先出手。</p>
+    <div class="actions"><a class="btn" href="https://apps.apple.com/app/id6847547771">在 App Store 查看 ↗</a><a class="plain" href="#guide-zh">四城挑战攻略 ↓</a></div>
+    <div class="store">
+      <p>免费体验云顶空港的团队竞技。离线挑战人机，或和好友连接同一无线网络，凭六位房间码一起开战。</p>
+      <p><strong>当前在售 · 1.3.2</strong> 在主屏幕上可能显示为「灼空战线」。这一版无法购买完整版或恢复购买。</p>
+      <a href="support.html#access-zh">准备中的 1.3.3 会有哪些变化？</a>
+    </div>
+  </div>
+</section>
+<section class="wrap film" id="film-zh" aria-labelledby="film-title-zh">
+  <div>
+    <p class="over">01　/　夺星接力</p>
+    <h2 id="film-title-zh">第一颗星核，<br>现在交，还是再攒？</h2>
+    <p>跑进青色光圈，一颗星核换一分，攒齐四颗能换六分。可要是中途出局，手里的星核就会掉在原地。交付点每 30 秒换一次，你打算走哪条路？</p>
+    <p><strong>准备中的 1.3.3</strong> 将恢复一次性购买完整版的功能。完整版包括夺星接力、四城挑战、全部四张地图与四种模式、六套外观和不限次数开房。</p>
+    <p>1.3.3 可免费开房两次，输码加入好友房始终免费。符合条件的 1.2.0 及更早版本玩家保留完整版权益。<a href="support.html#access-zh">了解购买与恢复方式</a></p>
+  </div>
+  <figure>
+    <img src="noa-view.webp" width="1024" height="576" loading="lazy" alt="霓虹水岸的水上高架">
+    <figcaption>霓虹水岸场景图。主视觉、头像和场景远景使用 AI 生成图像，音乐和音效由游戏实时合成。</figcaption>
+  </figure>
+</section>
+<section class="guide" id="guide-zh" aria-labelledby="guide-title-zh"><div class="wrap">
+  <p class="over">02　/　四城挑战</p>
+  <h2 id="guide-title-zh">四座城，十二颗星章。</h2>
+  <p class="lead">从大厅的「四城挑战」出发。每站完赛、达成专项、赢得比赛各给一颗星章。先跑完四站，再补齐四个专项，即使一场都没赢，也能集够八星。重复挑战会保留已拿到的星章。</p>
   <ol class="cities">
     <li><img src="jade-view.webp" width="1024" height="576" loading="lazy" alt="浮岚海庭的朱红回廊">
       <div><small>01　/　浮岚海庭　·　夺星接力</small><h3>逐星过海</h3><strong>交付得分至少 3 分</strong>
@@ -78,36 +143,31 @@
       <p>每回合只有一次机会。和队友一起行动，攻守交换后仍可继续累计本场的助攻。</p></div></li>
   </ol>
   <div class="invite">
-    <div><h3>约个八星挑战</h3><p>把这条路线发给朋友，看看谁先解锁「极光行者」。游戏内常驻挑战，无需报名或提交战绩。</p></div>
-    <a class="btn" href="#guide" id="share">分享攻略 ↗</a>
+    <div><h3>约个八星挑战</h3><p>把攻略发给朋友，比比谁先拿到八颗星章。每个人的进度都保存在自己的设备上。</p></div>
+    <a class="btn" href="https://echojfree.github.io/skyreave-support/#guide-zh" data-share aria-controls="result-zh">分享攻略 ↗</a>
   </div>
-  <output id="result" aria-live="polite"></output>
+  <output id="result-zh" aria-live="polite"></output>
 </div></section>
 <section class="wrap footnote">
-  <div><h2>准备好第一局</h2><p>了解离线训练、附近好友房和本机存档。</p></div>
-  <a class="plain" href="support.html">查看玩家支持 →</a>
+  <div><h2>准备好第一局</h2><p>了解语言切换、附近好友房和本机存档。</p></div>
+  <a class="plain" href="support.html#zh">查看玩家支持 →</a>
 </section>
-<section id="en" lang="en" class="paper wrap">
-  <p class="over">SKYREAVE　/　iOS</p>
-  <h2 class="english-title">Four cities. Twelve medals. Eight to unlock.</h2>
-  <nav class="english-links" aria-label="English pages"><a href="support.html#en">Player support</a><a href="privacy.html#en">Privacy policy</a><a href="#main" lang="zh-Hans">简体中文 ↑</a></nav>
-  <p>Version 1.3.2 (Build 7) is the current update. Downloads depend on App Review and release in your region. The listing may be unavailable until then. <a href="https://apps.apple.com/app/id6847547771">Check App Store availability ↗</a></p>
-  <p><strong>The game opens in English and also supports Simplified Chinese.</strong> For free solo play, open <span lang="zh-Hans">训练场</span> (Training), choose <span lang="zh-Hans">云顶空港</span> (Sky Dock) and start Team Clash. The Four-City Circuit is part of the one-time full-version unlock.</p>
-  <h3>How to earn eight medals</h3>
-  <p>Each city awards a medal for finishing, one for completing its objective and one for winning. Finish all four matches and complete the four objectives below to unlock the <span lang="zh-Hans">极光行者</span> cosmetic. You keep earned medals when you retry.</p>
-  <ol>
-    <li><strong>Star Relay</strong> · Carry golden stars into the cyan ring for at least three points. One star scores one point. Four together score six.</li>
-    <li><strong>Team Clash</strong> · Cross the gold arrows to use two speed boosts.</li>
-    <li><strong>Flux Point</strong> · Hold the zone for five seconds. The timer pauses while both teams are inside.</li>
-    <li><strong>Core Rush</strong> · Earn a total of two eliminations or assists in a match.</li>
-  </ol>
-  <p><a href="#film">Watch 15 seconds of gameplay ↑</a> The footage shows a scripted desktop test session. The iOS experience may differ. The key art, avatar and distant scenery use AI-generated images. The game synthesizes its sound effects in real time.</p>
-</section>
-<script src="share.js" defer></script>
+</div>
 </main>
 <footer><div class="wrap bottom">
   <span>© 2026 echo　·　Skyreave</span>
-  <nav aria-label="页脚"><a href="./">游戏首页</a><a href="support.html">玩家支持</a><a href="privacy.html">隐私政策</a></nav>
+  <nav data-locale="en" lang="en" aria-label="Footer">
+    <a href="./" aria-current="page">Home</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a class="language" href="#zh" lang="zh-Hans">简体中文</a>
+  </nav>
+  <nav data-locale="zh" lang="zh-Hans" aria-label="页脚">
+    <a href="./#zh" aria-current="page">首页</a>
+    <a href="support.html#zh">玩家支持</a>
+    <a href="privacy.html#zh">隐私政策</a>
+    <a class="language" href="#en" lang="en">English</a>
+  </nav>
 </div></footer>
 </body>
 </html>
